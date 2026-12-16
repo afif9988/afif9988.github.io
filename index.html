@@ -712,5 +712,13 @@ lb.addEventListener('touchend', function(e){
   touchX = null;
 }, {passive:true});
 </script>
+<style>.job-media img{cursor:zoom-in}</style>
+<script>
+document.querySelectorAll('.job-media img').forEach(function(img){
+  img.addEventListener('click', function(){
+    openLightbox([{src: img.src, cap: img.alt}], 0);
+  });
+});
+</script>
 </body>
 </html>
